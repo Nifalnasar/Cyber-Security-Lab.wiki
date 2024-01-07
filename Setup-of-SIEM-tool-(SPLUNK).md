@@ -1,9 +1,9 @@
-#Usage of SIEM Tool:
-Log Analysis
-Security Investigation
-Log Monitoring and perform Incident Response
-Customized Dashboards can be created to analysis and investigate Logs
-Analyze data through patterns in a Analytical Manner
+# Usage of SIEM Tool:
+* Log Analysis.
+* Security Investigation
+* Log Monitoring and perform Incident Response
+* Customized Dashboards can be created to analysis and investigate Logs
+* Analyze data through patterns in a Analytical Manner
 
 #Components of SIEM Tool:
 Forwarders: Collect Data from various sources and send it to Splunk Indexer
