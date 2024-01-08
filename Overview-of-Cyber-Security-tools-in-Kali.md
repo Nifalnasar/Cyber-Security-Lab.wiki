@@ -88,7 +88,194 @@ Methodologies
 > DMitry (Deepmagic Information Gathering Tool) is a reconnaissance tool designed for gathering intelligence about a target during network assessments or penetration testing.
 
 `dmitry -i 8.8.8.8`
+
 In this command the 'i' flag perform a whois lookup on the IP address of a host.
 
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/84eb3393-fc12-48ee-86e5-d2904e912671)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/b1003d5e-f5f7-4a95-822f-5df12b69c259)
+
+`dmitry -w google.com`
+
+Here the 'w' flag perform a whois lookup on the domain name of a host.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/a0b5913e-1ba6-4d81-ab97-cab434bd82d0)
+
+`dmitry -s google.com`
+
+Here the 's' flag Perform a search for possible subdomains
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/4b7a2a3c-69ac-4c80-b780-80e3b2867272)
+
+`dmitry -e google.com'
+
+Here the 'e' flag perform a search for possible email addresses
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/1d4feedb-2603-4fb1-9962-028db2531690)
+
+
+Service Enumeration
+
+> By this we can get to know which all are live application running on the system
+
+# Vulnerability Analysis Tools
+
+## 1. Legion
+
+High Level Summary
+
+> Legion tool is a super-extensible and semi-automated network penetration testing framework.GUI with panels and a long list of options that allow pentesters to quickly find and exploit attack vectors on hosts. It has the feature of real-time auto-saving of project results and tasks.
+
+Recommendations
+
+> Automatic detection of CVEs (Common Vulnerabilities and Exposures) and CPEs (Common Platform Enumeration).
+
+Methedologies
+
+> Its free utility tool available in kali linux which is GUI Based and also we can customize it.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/a5c744b5-371a-4557-9abf-5e0fc75b4aa4)
+
+we can use the ip address or url check the Vulnerability Analysis
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/d0d45d34-2019-4610-a82c-34701aaa364d)
+
+Several tools will be used for information gathering and find out the cVe(Common Vulnerability and exposure of the url or ip address)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f384ff7a-8c47-4b1c-ad37-278418fcdca0)
+
+Host, Port and protocol of the url
+
+Service Enumeration
+
+> N.A.
+
+Penetration
+
+> We can get the information of open ports of host and many more options like auto detecting CVE
+
+## 2. Lynis
+
+High Level Summary
+
+> Lynis is a widely used open-source security auditing tool for Unix and Linux-based systems. It is designed to perform system and security audits to identify potential vulnerabilities and configuration issues.
+
+Recommendations
+
+> Regularly run Lynis, address identified vulnerabilities and implement recommended hardening measures to ensure ongoing security compliance on your Linux system.
+
+Methodologies
+
+> Analyze the pentest report to identify high-priority vulnerabilities and misconfigurations flagged by the testers.
+
+`lynis audit system --forensics --verbose'
+
+Here the 'forensics' flag perform forensics on a running or mounted system and the 'verbose' flag gives a detailed output on screen.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/90911ecb-06ce-406a-90a5-21cf50c1557c)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/4266d8f2-e715-458b-a8ae-7fad86b052af)
+
+Lynis checks the system for security-related information, such as user accounts, system configurations, file permissions, and network settings. It identifies potential security risks and provides recommendations for improvement.
+
+Service Enumaration
+> N.A.
+
+## 3. Nikito
+
+High Level Summary
+
+> Nikto is an open-source web server scanner which performs comprehensive tests against web servers for multiple items.Nikto can check for server configuration items such as the presence of multiple index files, HTTP server options, and will attempt to identify installed web servers and software.
+
+Recommendations
+
+> This Tool is majorly used in port scanning and security audititng
+
+Methodologies
+
+> Its free utility tool available in kali linux
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/b836f499-27b0-465f-a140-11c901b1e487)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/d2ecc503-ffed-4c91-bc28-9e9b52bb9a1c)
+
+Discovers Hosts, Scanning order and port specification, The detection of service or version and operating system, Scanning Ports.
+
+Service Enumeration
+
+> Nikto performs service enumeration by scanning web servers to identify open ports, extract banners for service identification, and assess configurations, aiding in the discovery of potential vulnerabilities and security risks.
+
+Penetration.
+
+> We can get the information of open ports in that particular domain
+
+# Web Application Analysis Tools
+
+## 1. Burp Suite
+
+High-Level Summary
+
+> Burp Suite is a cybersecurity tool designed for web application security testing. It is help in finds bugs in the websites and is gui based tool.
+
+Recommendations
+
+> It is used to perform security testing in web application and also finding exploits in that surface.
+
+Methodologies
+
+* Proxy: Burp Suite acts as a proxy server between the user's browser and the target web application. It allows the user to intercept and modify the communication between the two, enabling the analysis and manipulation of HTTP requests and responses.
+* Intruder: Burp Intruder is a powerful tool for performing automated attacks against web applications. It can be used to test the susceptibility of an application to different types of attacks, such as brute force and parameter tampering.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/b042c7fc-a9df-4609-ab9c-b4bfcea9ecb4)
+
+Using the proxy option with intercept turned on, we can intercept the http get request from the user and modify the request according to our need.
+
+Service Enumeration
+
+> N.A.
+
+## 2. WPScan-(WordPress Scan)
+
+High-Level Summary
+
+> WordPress is known to have many flaws and vulnerabilities. WPScan will scan the WordPress website for its version, plugins, users and also has an in-built password cracker
+
+Recommendations.
+
+> This is used specifically for Websites hosted on WordPress.
+
+Methodologies
+
+> Checking the version of WordPress used and associated vulnerabilities for that version.Checks for database dumps that may be openly accessible.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/8973b199-3812-407f-b441-92db58ee0b15)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/488d1d24-eaaf-4cac-b85e-636bef2773c8)
+
+Service Enumeration
+
+> N.A.
+
+## 3. WhatWeb
+
+High-Level Summary
+
+> WhatWeb identifies websites. It recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices.
+
+Recommendations
+
+> It scans website with aggression level set to 1 -v is for more readablility
+
+Methodologies
+
+> This tool can identify and recognize all the web technologies available on the target website. This tool can identify technologies used by websites such as blogging, content management system, all JavaScript libraries.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/e1035ed3-5ad0-46fe-928f-52ba2e430dab)
+
+Service Enumeration
+> N.A.
+
+Penetration
+
+> WhatWeb is responsible for grabbing particular information from the target website. Whatweb works as an information-gathering tool and can identify all the email addresses, SQL errors, technology used in the website.
+
+# Database Management Tools
 
