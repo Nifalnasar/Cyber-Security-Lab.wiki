@@ -279,3 +279,155 @@ Penetration
 
 # Database Management Tools
 
+## 1. SqlMap
+
+High-Level Summary
+> Sqlmap is a python based tool; therefore it should operate on any system that supports Python. The purpose of sqlmap is to find and take benefit of SQL injection vulnerabilities in web applications.
+
+Recommendations
+> It includes a robust detection engine, numerous specialist features for the ultimate penetration tester, and a wide range of switches that span database fingerprinting, data retrieval from databases, access to the underlying file system, and executing commands on the operating system via out-of-band connections.
+
+Methodologies
+> When it detects one or more SQL injections on the target host, the user can choose from a number of options, including performing an extensive back-end database management system fingerprint, retrieving DBMS session user and database, enumerating users, password hashes, privileges, databases, dumping entire or user-specific DBMS table/columns, running his own SQL statement, reading particular files on the file system and more.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/0adb92a7-4876-4e74-9696-cc48f79279e2)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> By giving DBMS credentials, IP address, port, and a database name, it is possible to connect to the database directly without using SQL injection.
+
+# Password Attack Tools
+
+## 1. Medussa
+
+High-Level Summary
+> Medusa is a modular, speedy, and parallel, login brute-forcer. It is a very powerful and lightweight tool. Medusa tool is used to brute-force credentials in as many protocols as possible which eventually lead to remote code execution. It currently has over 21 modules, some of which are: PcAnywhere, POP3, CVS, FTP etc.
+
+Recommendations
+> N.A.
+
+Methodologies
+> It works on brute force method.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f1d38772-da74-4040-9807-4245e7c758eb)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> It uses the wordlist which is available on kali linux and apply brute force method.
+
+## 2. Crunch
+
+High-Level Summary
+> In order to hack a password, we have to try a lot of passwords to get the right one. When an attacker uses thousands or millions of words or character combinations to crack a password there is no surety that any one of those millions of combinations will work or not
+
+Recommendations
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+
+Methodologies
+> crunch is a wordlist generating tool that comes pre-installed with Kali Linux. It is used to generate custom keywords based on wordlists. It generates a wordlist with permutation and combination. We could use some specific patterns and symbols to generate a wordlist.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/aca05a74-eaf3-4396-b819-bf6fe19c18f3)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> It uses the wordlist which is available on kali linux and apply brute force method
+
+## 3. Hash Finder
+
+High-Level Summary
+> As the name is it used to identify the type of hashes that is given as input further based on the hash information we can crack hash using any other tools.
+
+Recommendations
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+
+Methodologies
+> It simply suggests type of hash whether its of MD5 or hash
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/e919d062-fa45-4571-bac8-d94fb93bbcd0)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+# Wireless attacks Tools
+
+## 1. Wifite
+
+High-Level Summary
+> Wifite is a tool to audit WEP or WPA encrypted wireless networks. It uses aircrack-ng, pyrit, reaver, tshark tools to perform the audit.
+
+Recommendations
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+
+Methodologies
+> When cracking the passwords for multiple networks it sorts them based on their signal strength. Packed with a lot of customizing options to improve the effectiveness of the attack. Changes mac address while attacking to make the
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/503426dd-94d7-41b7-b9a0-9becb6fb596f)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+## 2. Revear
+
+High-Level Summary
+> Reaver is a package that is a handy and effective tool to implement a brute force attack against Wifi Protected Setup (WPS) registrar PINs to recover WPA/WPA2 passphrases. It is depicted to be a robust and practical attack against WPS, and it has been tested against a wide variety of access points and WPS implementations. In today’s time hacking WPA/WPA2 is exceptionally a tedious job.
+
+Recommendations
+> Normal Dictionary attack could take days, and still will not succeed. On average Reaver will take 4-10 hours to recover the target AP’s plain text WPA/WPA2 passphrase, depending on the AP. Generally, it takes around half of this time to guess the correct WPS pin and recover the passphrase.
+
+Methodologies
+> First we can scan the available networks with airodump-ng and selected one network and we will take the bssid of that network and we will give the input to the reaver and try to brutteforce the password.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/3dbb14f0-af6d-4fab-a484-5ec16fba2bc1)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+## 3. Bully
+
+High-Level Summary
+> Bully is a new implementation of the WPS brute force attack, written in C. It is conceptually identical to other programs, in that it exploits the (now well known) design flaw in the WPS specification. It has several advantages over the original reaver code. These include fewer dependencies, improved memory and cpu performance, correct handling of endianness, and a more robust set of options.
+
+Reccomendations
+> none
+
+Methodologies
+> Bully can be used by security professionals and network administrators to assess the security of wireless networks. Specifically, Bully is designed to exploit vulnerabilities in the WPS (Wi-Fi Protected Setup) feature commonly found in routers. WPS is intended to simplify the process of connecting devices to a Wi-Fi network, but some implementations have been found to have security flaws that can be exploited.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/9e4e19fb-dcc9-48fe-95c2-38701f0e1909)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+# Reverse Engineering Tools
+
+## 1. Nasm
+
+High-Level Summary
+> NASM stands for Netwide Assembler. It's a popular assembler for the x86 architecture used in many Unix-like operating systems, including Linux.
+
+Recommendations
+> This tool Nasm very useful when we have understand the machine level language and what it does.
+
+Methodologies
+> NASM take assembly language code, which is a low-level programming language that closely maps to machine code, and convert it into machine code or object code that a computer's processor can understand and execute.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/9622a9df-a630-45c2-a411-ddbdc2a661df)
+
