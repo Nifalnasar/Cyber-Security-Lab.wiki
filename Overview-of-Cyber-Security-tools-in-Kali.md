@@ -431,3 +431,236 @@ Methodologies
 
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/9622a9df-a630-45c2-a411-ddbdc2a661df)
 
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+## 2. Radare2
+
+High-Level Summary
+> Radare2 is an open-source framework for reverse engineering and binary analysis. It provides a comprehensive set of tools for examining, analyzing, and understanding binary files.
+
+Recommendations
+> Radare2 is used by a diverse group of individuals, including security professionals, researchers, and hobbyists. It is particularly useful for reverse engineers, who rely on tools like r2 to understand and analyze code at a low level. This article will introduce you to radare2 and explore its key features and benefits.
+
+Methodologies
+> Disassembling and analyzing code, Debugging with Radare2 is also possible
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/aa716924-d06d-4d9a-8c66-87816f637fb1)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+# Exploitation tools
+
+## 1. Metasploit
+
+High-Level Summary
+> Metasploit is an open-source platform that supports vulnerability research, exploit development, and the creation of custom security tools.It contains many exploits and we can get exploit to many well known vulnerabilities. And it also supports some scanners to.
+
+Recommendations
+> None
+
+Methodologies
+> Metasploit is a powerful and widely used penetration testing framework that assists security professionals in identifying and exploiting vulnerabilities in computer systems. It provides a set of tools, resources, and exploits to test the security of a network or system
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/e6afb35c-03d7-4450-ab79-3e7a3e3b5f84)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> The penetration testing use of Metasploit revolves around simulating real-world cyber attacks in a controlled environment to identify and address vulnerabilities in computer systems, networks, and applications.
+
+## 2. Searchsploit
+
+High-Level Summary
+> SearchSploit is a command-line search tool for Exploit-DB that allows you to take a copy of the Exploit Database with you.
+
+Recommendations
+> SearchSploit is very useful for security assessments when you don’t have Internet access because it gives you the power to perform detailed offline searches for exploits in the saved Exploit-DB.
+
+Methodologies
+> suppose we are taking the vulnerable machine here i.e 192.168.219.129 we get some info about the services that are running on the port here take port 21 so the service running on the port 21 is vsftpd 2.3.4 if try check for the possible exploit in searchsploit we can get the result.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/8e6618fc-7fc7-4fa9-8a98-a488e3fb9157)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/3131af01-0d5d-490b-ae54-a467b7a2b2b6)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+# Sniffing and Spoofing tools
+
+## 1. Wireshark
+
+High-Level Summary
+> Wireshark is a free and open-source packet analyzer tool used for network troubleshooting, analysis, and communication protocol development and education.
+
+Recommendations
+> It captures network traffic from ethernet, Bluetooth, wireless (IEEE.802.11), and frame relay connections, among others, and stores that data for offline analysis.
+
+Methodologies
+> This image shows the main page of the wireshark it contains many options for capturing the traffic the we select interface eg eth0 for Ethernet we can see that some traffic going through eth0 we can select the interface and start the capture
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/4e6b5805-7eee-45ef-9746-9c2bb9124369)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/1e1a28e3-31da-47fe-81cd-d2b3f98ae7e5)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> We can filter as per our requirement which we need.
+
+## 2. TcpDump
+
+High-Level Summary
+> This program allows you to dump the traffic on a network. tcpdump is able to examine IPv4, ICMPv4, IPv6, ICMPv6, UDP, TCP, SNMP, AFS BGP, RIP, PIM, DVMRP, IGMP, SMB, OSPF, NFS and many other packet types.
+
+Recommendations
+> It can be used to print out the headers of packets on a network interface, filter packets that match a certain expression. You can use this tool to track down network problems, to detect attacks or to monitor network activities.
+
+Methodologies
+> we use tcpdump command to run tcpdump -i to specify interface here we are using eth0 interface that is ethernet -v increase the verbosity are make the output more readable.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/e3e749d6-bc9d-4496-a797-e123279d6781)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A.
+
+## 3. Macchanger
+
+High-Level Summary
+> GNU MAC Changer is an utility that makes the manipulation of MAC addresses of network interfaces easier. MAC addresses are unique identifiers on networks, they only need to be unique, they can be changed on most network hardware.
+
+Recommendations
+> Kali linux comes pre installed with a tool called macchanger which allows us to change mac address on a temporary basis.
+
+Methodologies
+> If you have prior experience with Kali Linux then you would understand that eth0 is the name of the system’s networking interface card or NIC. Always remember to specify the name of the interface whenever working with macchanger. Let us now change into a particular mac address, If you observe the help option then you can see that in order to that we need to use the -m argument. Use the help option well if you want to get proficient in using professional tools.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f88511e0-2609-4c65-9c9d-6ec344e11e27)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/52c2db6d-6059-4252-9bd4-4ad0a0899d5a)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> Sometimes to manipulate the mac address we have to change the device Mac Address
+
+# Post Exploitation Tool
+
+## 1. Weevely
+
+High-Level Summary
+> Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
+
+Recommendations
+
+> At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+
+Methodologies
+> suppose when generated and ran the payload in the target machine we got the reverse shell using netcat
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/82ccdc7a-86f7-4860-b52d-f8e38141c307)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f90df83a-4b28-4254-93e3-c48ce363631f)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+## 2. Mimikatz
+
+High-Level Summary
+> Mimikatz is also capable of assisting in lateral movements and privilege escalations. Attacks like Pass-the-Hash, Pass-the-Ticket, Over-Pass-the-Hash, Kerberoasting etc. can also be achieved with Mimikatz.
+
+Recommendations
+> Mimikatz abuses and exploits the Single Sign-On functionality of Windows Authentication that allows the user to authenticate himself only once in order to use various Windows services.
+
+Methodologies
+> After a user logs into Windows, a set of credentials is generated and stored in the Local Security Authority Subsystem Service (LSASS) in the memory. As the LSASS is loaded in memory, when invoked mimikatz loads its dynamic link library (dll) into the library from where it can extract the credential hashes and dumps them onto the attacking system, and might even give us cleartext passwords.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/d875a22d-eb92-4fe1-86f4-8a5d4c2d9e8d)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+# Social Engineering Tools
+
+## 1. SET(Social Engineering Tool kit)
+
+High-Level Summary
+> The Social-Engineer Toolkit (SET) is an open-source Python-driven tool aimed at penetration testing around Social-Engineering.It can be used to perform various social engineering attacks like email phisphing, site phisphing etc.
+
+Recommendations
+> The Spear-phishing module allows you to specially craft email messages and send them to your targeted victims with attached FileFormatmalicious payloads. For example, sending malicious PDF document which if the victim opens, it will compromise the system.
+
+Methodologies
+> The web attack module is a unique way of utilizing multiple web-based attacks in order to compromise the intended victim. This module is used by performing phishing attacks against the victim if they click the link. There is a wide variety of attacks that can occur once they click a link.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/565cf555-dcb5-4ab2-aeed-79f483bda6b5)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+# Forensic Tools
+
+## 1. BinWalk
+
+High-Level Summary
+> Binwalk is a great tool when we have a binary image and have to extract embedded files and executable codes out of them.
+
+Recommendations
+> It is even used to identify the files and codes which are embedded inside the firmware images. Binwalk is compatible with magic signatures for UNIX file utility as it uses libmagic library.
+
+Methodologies
+> Binwalk supports a variety of command-line options that allow you to customize the analysis and extraction process, such as the signature database to use, the output format, or the extraction options. You can use these options to fine-tune the analysis and extraction to suit your needs.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/acdbc270-3955-41c9-8cb3-44b70f351262)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
+
+## 2. Autopsy
+
+High-Level Summary
+> Autopsy is a digital forensics tool that is used to gather the information form forensics. Or in other words, this tool is used to investigate files or logs to learn about what exactly was done with the system.
+
+Recommendations
+> It could even be used as a recovery software to recover files from a memory card or a pen drive.
+
+Methodologies
+> Autopsy comes pre-installed in Kali Linux Just type “autopsy” in the terminal.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/d952e3f2-6ad5-450a-9a9b-f2d643c61895)
+
+Service Enumeration
+> N.A.
+
+Penetration
+> N.A
