@@ -46,5 +46,49 @@ it used to perform OS fingerprinting on the specified IP address.
 
 Service Enumeration
 
+## 2. Netcat
+### High Level Summary
+> Netcat, often abbreviated as "nc," is a versatile and powerful command-line networking tool used for various networking tasks it provides a simple yet effective way to read and write data across network connections using TCP or UDP protocols.
+### Recommendations
+> Security Considerations: Be aware of the security implications when using Netcat, especially when dealing with remote connections.
 
+> Be Cautious with Backdoors: While Netcat can be used for legitimate purposes, creating backdoors with it for unauthorized access is a security risk.
+
+> Firewall Settings: Check and adjust firewall settings as needed. Some operations with Netcat may require specific ports to be open, and modifying firewall rules may be necessary.
+
+### Methodologies
+> Netcat is used for port scanning, file transfer, remote shell access, chat servers, port forwarding, banner grabbing, proxying.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f8fba3c2-8bac-4be0-9ac5-284442c0c90d)
+
+I was able to chat between two diffrent terminals using the loopback address in the same machine using netcat.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/a38221d3-f5da-404b-8836-ed0ada73974c)
+
+Different functions available in netcat.
+
+Service Enumeration.
+
+> Use Netcat to connect to specific ports on a target machine and gather information about the services running on those ports.
+
+>Example:`nc -v target_host target_port`
+
+## 3.DMitry
+
+High Level Summary
+
+> DMitry is an open-source command-line tool designed for intelligence gathering during the reconnaissance phase of penetration testing or network assessments. It aims to collect as much information as possible about a target domain, including subdomains, IP addresses, network infrastructure, and more.
+
+Recommendations
+
+> Information Gathering Tool through which we can get all basic required information of it.
+
+Methodologies
+
+> DMitry (Deepmagic Information Gathering Tool) is a reconnaissance tool designed for gathering intelligence about a target during network assessments or penetration testing.
+
+`dmitry -i 8.8.8.8`
+In this command the 'i' flag perform a whois lookup on the IP address of a host.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/84eb3393-fc12-48ee-86e5-d2904e912671)
 
