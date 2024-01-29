@@ -55,10 +55,17 @@ To perform the attack we will be using the DNS spoof plugin that is available in
 
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/2b79785d-5dcc-4d2d-aec3-8c0e6f7ec4d7)
 
+we will turn on the redirection and which website we spoof the DNS. So first start the Dns spoofing using the plugin in the Ettercap plugins.
+
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/8e91fa7a-c6c1-4a48-9aa5-79e708b7c93e)
 
+So we can see that we have Dns_spoof plugin. After starting the Dns spoofing we will use Arp poisoning again to make the attack successful.
+
+We will add all the gate way as the first target and others host as the second target. Now if we try to navigate to the specified website it should goto Apache server running on the attacker machine.
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/ec685187-9eb2-4e6c-9b38-8925bde66ef6)
 
 So the attack is successful.
 
+### Splunk Logs
 
+So we can see in the Splunk logs that we were redirected to other website that is a Apache server.
