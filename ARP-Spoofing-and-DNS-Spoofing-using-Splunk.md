@@ -67,5 +67,6 @@ We will add all the gate way as the first target and others host as the second t
 So the attack is successful.
 
 ### Splunk Logs
+![WhatsApp Image 2024-01-29 at 22 37 32_01bc50b5](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/ec3767d3-9a2a-473c-b71d-a19751e84aea)
 
 So we can see in the Splunk logs that we were redirected to other website that is a Apache server.
