@@ -40,7 +40,8 @@ So here the target is 192.168.21.128 and the target gateway is 192.168.21.2
 Then we perform the ARP poisoning attack
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/cd39e571-0c55-4144-9b89-2e0b436c9c93)
 
-
+Now we can see that we are able to see the traffic.
+So our attack is successful.
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/1e972f0c-4363-4467-a57b-4d3543e2fe6f)
 
 
