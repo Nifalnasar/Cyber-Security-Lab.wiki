@@ -33,4 +33,15 @@ Arp spoofing attack.
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f9404098-7996-4361-98de-e1e600fdba59)
 
 To find the Victim gateway.
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/3a09d031-7f9b-4225-9002-4d00d5baf917)
+
+So here the target is 192.168.21.128 and the target gateway is 192.168.21.2
+
+Then we perform the ARP poisoning attack
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/cd39e571-0c55-4144-9b89-2e0b436c9c93)
+
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/1e972f0c-4363-4467-a57b-4d3543e2fe6f)
+
+
 
