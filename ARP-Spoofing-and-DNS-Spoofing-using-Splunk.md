@@ -44,5 +44,7 @@ Now we can see that we are able to see the traffic.
 So our attack is successful.
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/1e972f0c-4363-4467-a57b-4d3543e2fe6f)
 
-
-
+### Splunk Logs
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/dc4b46be-fbf2-4ec9-abe9-7459360862de)
+When analyze the splunk reports we can see that http request was successful but
+there was no sign of showing arp spoof.
