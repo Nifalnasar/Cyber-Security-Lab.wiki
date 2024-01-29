@@ -1,0 +1,36 @@
+## TOOL USED HERE
+### ETTERCAP
+Ettercap is a comprehensive, open-source network security tool used for analyzing,
+monitoring, and manipulating network traffic in a computer network. Originally
+developed for Unix-like operating systems, it has since been adapted for Windows
+as well. Ettercap operates as a man-in-the-middle (MITM) attack tool, allowing
+cybersecurity professionals, penetration testers, and ethical hackers to inspect and
+modify data as it passes through a network.
+
+### Familiarization with tool
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/491abb70-d5fe-4240-9677-c4a01c144c15)
+
+So here we set the interface on which have to start sniffing and related attacks. Then we start sniffing on the interface.
+
+## ARP SPOOFING
+ARP spoofing is the process of linking an attacker’s MAC address with the IP
+address of a legitimate user on a local area network using fake ARP messages. As
+a result, data sent by the user to the host IP address is instead transmitted to the attacker.
+
+### CAUSE OF ATTACK
+The main cause of ARP spoofing attacks is the fundamental trust issue within the
+Address Resolution Protocol (ARP) itself. ARP is a network communication protocol
+that helps devices translate IP addresses, which are easy for humans to remember,
+into MAC addresses, which are the unique identifiers used by network devices.
+
+### PREVENTION
+We can prevent it by implementing the IDS(Intrusion detection system).
+Using the Arp-spoof detecting software.
+
+### PERFORMING THE ATTACK
+First we discover all the hosts and choose the target on which we want to perform
+Arp spoofing attack.
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/f9404098-7996-4361-98de-e1e600fdba59)
+
+To find the Victim gateway.
+
