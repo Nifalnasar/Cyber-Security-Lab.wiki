@@ -59,5 +59,6 @@ To perform the attack we will be using the DNS spoof plugin that is available in
 
 ![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/ec685187-9eb2-4e6c-9b38-8925bde66ef6)
 
+So the attack is successful.
 
 
