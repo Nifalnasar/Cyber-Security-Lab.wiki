@@ -49,5 +49,15 @@ In a DNS spoofing attack, the attacker exploits vulnerabilities in the DNS resol
 To prevent DNS spoofing, organizations and individuals should implement several key measures. Firstly, deploy DNS Security Extensions (DNSSEC) to authenticate and verify the integrity of DNS data through cryptographic signatures. Additionally, configure DNS resolvers to limit open access, ensuring they respond only to authoritative queries.
 
 ### PERFORMING THE ATTACK
-So to perform the attack we will be using the DNS spoof plugin that is available in Ettercap that we previously used.
+To perform the attack we will be using the DNS spoof plugin that is available in Ettercap that we previously used.
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/096f93af-610e-40ad-acfb-0178c909a69b)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/2b79785d-5dcc-4d2d-aec3-8c0e6f7ec4d7)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/8e91fa7a-c6c1-4a48-9aa5-79e708b7c93e)
+
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/ec685187-9eb2-4e6c-9b38-8925bde66ef6)
+
+
 
