@@ -1,121 +1,97 @@
+## Basic Working of Wi-Fi.
 
-# 1.Learn the basic working of Wi-Fi and its types with various types of attacks on it.
+Radio Signals: Wi-Fi works by transmitting data over radio waves. Devices communicate in the Wi-Fi network by sending and receiving radio signals.
 
-## Basic Working of WiFi
+Access Points (APs) act as the central hub for Wi-Fi connections. They receive data from connected devices and transmit it to other devices on the network.
 
-Radio Signals: WiFi works by transmitting data over radio waves. Devices communicate in the WiFi network by sending and receiving radio signals.
+Network Identification: Wi-Fi networks are identified by their Service Set Identifier (SSID) which in simple terms is the network name.
 
-Access Points (APs) act as the central hub for WiFi connections. They receive data from connected devices and transmit it to other devices on the network.
+Authentication and Encryption: When a device connects to a Wi-Fi network, it undergoes an authentication process to verify its identity. Wi-Fi protocols such as WPA2 or WPA3 are used to secure data transmissions over the network.
 
-Network Identification: WiFi networks are identified by their Service Set IDentifier (SSID) which in simple terms is the network name.
+## Types of Wi-Fi.
 
-Authentication and Encryption: When a device connects to a WiFi network, it undergoes an authentication process to verify its identity. WiFi protocols such as WPA2 or WPA3 are used to secure data transmissions over the network.
+802.11 b/g/n: These are older Wi-Fi standards operating primarily in the 2.4 GHz frequency band. They offer relatively slower speeds compared to newer standards.
 
-# Types of WiFi
+802.11 ac: Also known as Wi-Fi 5, this standard operates in both the 2.4 GHz and 5 GHz bands, providing faster speeds and improved performance compared to older standards.
 
-802.11 b/g/n: These are older WiFi standards operating primarily in the 2.4 GHz frequency band. They offer relatively slower speeds compared to newer standards.
+802.11 ax: Also referred to as Wi-Fi 6, this is the latest Wi-Fi standard offering even higher speeds, lower latency, and improved efficiency, especially in high-density environments.
 
-802.11 ac: Also known as WiFi 5, this standard operates in both the 2.4 GHz and 5 GHz bands, providing faster speeds and improved performance compared to older standards.
+## Types of Wi-Fi Attacks.
 
-802.11 ax: Also referred to as WiFi 6, this is the latest WiFi standard offering even higher speeds, lower latency, and improved efficiency, especially in high-density environments.
-
-# Types of WiFi Attacks
-
-Eavesdropping (Passive Attacks): Attackers can intercept WiFi signals to capture sensitive information such as passwords or financial data without actively engaging with the network.
+Eavesdropping (Passive Attacks): Attackers can intercept Wi-Fi signals to capture sensitive information such as passwords or financial data without actively engaging with the network.
 
 Man-in-the-Middle (MITM) Attacks: In this type of attack, the attacker intercepts communication between two parties, potentially altering or eavesdropping on the data being transmitted.
 
-Brute Force Attacks: Attackers attempt to crack WiFi passwords by systematically trying all possible combinations until they find the correct one.
+Brute Force Attacks: Attackers attempt to crack Wi-Fi passwords by systematically trying all possible combinations until they find the correct one.
 
 Evil Twin Attacks: Attackers set up rogue access points with the same SSID as a legitimate network, tricking users into connecting to it and potentially exposing their data.
 
-Denial of Service (DoS) Attacks: Attackers flood a WiFi network with an overwhelming amount of traffic, causing it to become unavailable to legitimate users.
+Denial of Service (DoS) Attacks: Attackers flood a Wi-Fi network with an overwhelming amount of traffic, causing it to become unavailable to legitimate users.
 
-WPS Vulnerabilities: WiFi Protected Setup (WPS) is a feature that simplifies the process of connecting devices to a WiFi network, but it can also introduce security vulnerabilities if not properly configured, allowing attackers to gain unauthorized access.
+WPS Vulnerabilities: Wi-Fi Protected Setup (WPS) is a feature that simplifies the process of connecting devices to a Wi-Fi network, but it can also introduce security vulnerabilities if not properly configured, allowing attackers to gain unauthorized access.
 
-# 2.Perform Wi-Fi fingerprinting using Wigile, Inssider, and Kismet.
+## Connecting the wireless adapter,
 
-# Connect the wireless adapter using Wifite
+![WhatsApp Image 2024-03-03 at 09 39 18_2829d0ff](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/73205978-bf50-4f8b-b6cd-c9459edeb17e)
 
+## 2. Perform Wi-Fi fingerprinting.
 
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/584c1b34-480a-4d52-b2dc-729f5d8e36ef)
 
-n## Perform Wi-Fi fingerprinting
+## 3. Create an Access point with any Wi-Fi encryption standard and start testing the security of that connection using any Wi-Fi security testing tools, which should include (Aircrack-Ng, Wifite, not limited). Try to capture the 4-way handshake using these methods.
 
-### Wifite 
+> So our target here Nifal so we will be attacking this network and it's using the wpa-p
 
-> we swtich to `sudo` user and start wifite and scan the wifi network the around the area
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/584c1b34-480a-4d52-b2dc-729f5d8e36ef)
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/40887588-5320-4fba-a655-bda03a21ebeb)
+> Handshake is captured.
 
-> So we can see it shows all the available networks and how many clients are connected to it.
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/2a0c65da-c47f-4774-9225-4f7a32cfc0ac)
 
-# Create an Access point with any Wi-Fi encryption standard and start testing the security of that connection using any Wi-Fi security testing tools, which should include (Aircrack-Ng, Wifite, not limited). Try to capture the 4-way handshake using these methods.
-
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/f66f3059-2e99-4f22-80c7-ce59f8454ecb)
-
-> So our target here `Target ` so we will be attacking this network and it's using the `wpa-p`
-
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/da0be388-5c81-452b-8c40-f457c19b906f)
-
-> So it 1 deauthenticate the clients in that is connected to target network try to capture the handshake.
-
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/a64ac71c-bcd5-4b92-8c4b-15cac0e921e4)
-
-> It saves it as a pcap file and try to crack the password using the specified wordlist and we can see the key after cracking the i.e `12345678`.
-
+> It saves it as a pcap file and try to crack the password using the specified wordlist and we can see the key after cracking the i.e 123456789
 > So we try analyze the wireshark pcap that is saved along with this we can see that the 4 hand shake was captured.
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/4b88ed9e-522d-4eb1-b123-385a4a407bdb)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/cca260fa-f19f-4bc1-bfb2-ac6cfbde031e)
 
-## Also you have to create your dictionary file for cracking the passwords.
-
-To generate a wordlist, we can use the crunch command.
-
+## 4. After capturing the required files for testing, use dictionary generation and password cracking tools to crack the Wi-Fi password.
+> To generate a wordlist, we can use the crunch command.
 `crunch 8 12 012345678abcdefghijklmnopqrstuvwxyz -o wordlist.txt`
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/50dee5a4-377c-40ea-a397-2a1adef4382b)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/37e90a74-2f8d-404e-aa61-b0b85a0572be)
 
-# Use Rouge AP (WifiPhisher) to create an Evil twin, perform a basic phishing attack using this rouge AP, and document the difference between the two attacks you have performed.
+## 5. Use Rouge AP (WifiPhisher) to create an Evil twin, perform a basic phishing attack using this rouge AP, and document the difference between the two attacks you have performed.
 
-> We have install `WifiPhisher`. `sudo apt install WifiPhisher`
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/0db80af5-d39f-4c68-9c19-f299d52f78df)
 
- When run `WifiPhisher` we have to select which wifi fake have to create.
+> Then run WifiPhisher, we have to select which wifi fake have to create.
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ce3690ef-c263-4de0-9d6d-95ed8099820b)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/d00c9240-fc16-42b3-8418-9e697f348ba3)
 
+> We have to select what phishing we have to perform. I have selected auth login
 
-> We have to select what phishing we have to perform i have select auth login
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/e2fd92e3-6b82-461c-bb5a-8276c41128f2)
+![WhatsApp Image 2024-03-03 at 10 30 59_0d40d582](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/d7aee839-daf3-46ee-9452-d2887f14af9b)
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/5810c07b-44f8-4f94-b598-5a12fa6c9d21)
+> So with help of WifiPhisher we created fake Nifal wifi and we will try to connect ot it.
 
-> So with help of `WifiPhisher` we created fake Amrita wifi and we will try to connect ot it.
+![WhatsApp Image 2024-03-03 at 10 33 37_d045a731](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/4b12e02b-3d4f-4d67-a2c8-73035eb891a2)
 
-![WhatsApp Image 2024-02-24 at 21 02 51_9772fd97](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/f18a9c4f-7c9d-4747-985a-acd5ce8b96b1)
+> So as soon as the android device is connected it shows in the screen.
 
-> So as soon as the andriod device is connected it shows in the screen.
-
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/012f5357-2be8-4100-97de-26f3d69ce0fa)
-
-> And in the andriod device we are getting web page asking for password.
-
-![WhatsApp Image 2024-02-24 at 21 06 42_2854b01c](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/917fd153-a0a7-40df-948e-100826445616)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/514911ad-4cdf-4dd2-b3d2-64c4c1a7587f)
 
 > And we enter the password in the website it reflected back when we close the tool.
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/ed620ff2-629e-494b-abb6-ccea7ae5e9b4)
+![image](https://github.com/Nifalnasar/Cyber-Security-Lab/assets/141356053/20c5f1fe-d179-449a-a280-e93bac3c8965)
 
+## 6. Learn the protocol level working of WPA3 and how it differs from WPA2.
 
-# Learn the protocol level working of WPA3 and how it differs from WPA2.
 WiFi Protected Access 3 (WPA3) is the security protocol for WiFi networks succeeding WPA2. It enhances the security features and addresses some of the security vulnerabilities provided by WPA2.
 
-Key Establishment and Authentication
-WPA3 introduced a handshake protocol called Simultaneous Authentication of Equals (SAE), which is based on DragonFly Key Exchange Protocol. This mitigated the vulnerabilities present in WPA2's four way handshake, hence making the WPA3 resistant to offline dictionary attacks and password guessing attacks.
+Key Establishment and Authentication WPA3 introduced a handshake protocol called Simultaneous Authentication of Equals (SAE), which is based on DragonFly Key Exchange Protocol. This mitigated the vulnerabilities present in WPA2's four way handshake, hence making the WPA3 resistant to offline dictionary attacks and password guessing attacks.
 
-Encryption
-WPA3 introduced support for Galois Counter Mode (GCMP). This offers similar security to Chaining Message Authentication Code Protocol (CCMP) but is more efficient in terms of processing power, which can improve battery life of the devices.
+Encryption WPA3 introduced support for Galois Counter Mode (GCMP). This offers similar security to Chaining Message Authentication Code Protocol (CCMP) but is more efficient in terms of processing power, which can improve battery life of the devices.
 
-Protection against Brute Force Attacks
-WPA3 incorporated stronger protections against brute force attacks through the use of hash to group feature in the DragonFly handshake protocol. This made it significantly harder for attackers to guess the passphrase by making repeated brute force attempts.
+Protection against Brute Force Attacks WPA3 incorporated stronger protections against brute force attacks through the use of hash to group feature in the DragonFly handshake protocol. This made it significantly harder for attackers to guess the passphrase by making repeated brute force attempts.
 
-Forward Secrecy
-WPA3 offers perfect forward secrecy ensuring that even if an attacker were to compromise the network's security key in the future, they would not be able to decrypt past data transmitted in the network.
+Forward Secrecy WPA3 offers perfect forward secrecy ensuring that even if an attacker were to compromise the network's security key in the future, they would not be able to decrypt past data transmitted in the network.
