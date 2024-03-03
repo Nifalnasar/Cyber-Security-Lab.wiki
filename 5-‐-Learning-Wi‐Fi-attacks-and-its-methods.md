@@ -1,4 +1,5 @@
-# Learn the basic working of Wi-Fi and its types with various types of attacks on it.
+
+# 1.Learn the basic working of Wi-Fi and its types with various types of attacks on it.
 
 ## Basic Working of WiFi
 
@@ -32,16 +33,13 @@ Denial of Service (DoS) Attacks: Attackers flood a WiFi network with an overwhel
 
 WPS Vulnerabilities: WiFi Protected Setup (WPS) is a feature that simplifies the process of connecting devices to a WiFi network, but it can also introduce security vulnerabilities if not properly configured, allowing attackers to gain unauthorized access.
 
-# Connect the wireless adapter
+# 2.Perform Wi-Fi fingerprinting using Wigile, Inssider, and Kismet.
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/4cd624ad-18f4-4a3a-86c2-d0d10b643360)
+# Connect the wireless adapter using Wifite
 
 
-> We enable monitor mode in the adapter in the adapter.
 
-![image](https://github.com/anandurdas11/Exploring_Cyber_security/assets/83402050/7a6109ee-e692-4e69-aa48-1715f2918152)
-
-## Perform Wi-Fi fingerprinting
+n## Perform Wi-Fi fingerprinting
 
 ### Wifite 
 
